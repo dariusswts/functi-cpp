@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1758554318 source:c:\mycode\functii\functii\main.cpp
+	"functii2.h"
+
+1758125395 c:\mycode\functii\functii\functii.h
+	<iostream>
+	<fstream>
+
+1758548119 c:\mycode\functii\functii\tema.h
+	<iostream>
+	<fstream>
+
+1758554403 c:\mycode\functii\functii\functii2.h
+	<iostream>
+	<fstream>
+
